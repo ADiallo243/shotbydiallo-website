@@ -341,4 +341,7 @@
 <xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.shotbydiallo.com/fr/conseils/filmer-chambres-salle-reception" /></url>
   <url><loc>https://www.shotbydiallo.com/insights/plan-first-appointment-beauty-studio-videos</loc><xhtml:link rel="alternate" hreflang="en-CA" href="https://www.shotbydiallo.com/insights/plan-first-appointment-beauty-studio-videos" />
 <xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.shotbydiallo.com/fr/conseils/capsules-premier-rendez-vous-beaute" /></url>
+  <url>
+    <loc>https://www.shotbydiallo.com/insights/construction-project-progress-video-checklist</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
 </urlset>
